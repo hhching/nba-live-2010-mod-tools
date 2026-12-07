@@ -13,7 +13,7 @@ Get the toolkit ZIP from [Releases](https://github.com/hhching/nba-live-2010-mod
 3. Import a `.rpsgl` or `.rpsgl.1` model. The add-on finds the matching file automatically.
 4. After editing the model, use the export button and enter a base filename. The add-on writes both files in the pair.
 
-![NBA Live 10 model imported into Blender](https://i.postimg.cc/MKcbxL9y/head41.png)
+<img width="1435" height="839" alt="head41" src="https://github.com/user-attachments/assets/f81300fc-208a-4fda-849a-86cbe046ba1b" />
 
 ## RPSGL Texture Studio for Windows
 
@@ -23,7 +23,10 @@ Get the toolkit ZIP from [Releases](https://github.com/hhching/nba-live-2010-mod
 4. To replace a texture, use **Import PNG and Write Back**. This updates the opened `.rpsgl.1` file in place, so work on a backup copy.
 
 The app starts in English on non-Chinese systems. On the Chinese interface, click **EN** in the top-right corner to switch.
-![RPSGL Texture Studio on Windows](https://i.postimg.cc/NMfCx4BG/ping-mu-jie-tu-2026-12-07-174439.png)
+
+<img width="959" height="665" alt="texture" src="https://github.com/user-attachments/assets/8845a686-d3ea-4ef6-adef-01faab6f200b" />
+
+
 ## Bug reports
 
 Please include the asset filename, the steps you took, and any error message.
